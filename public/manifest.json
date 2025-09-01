@@ -1,0 +1,53 @@
+{
+  "name": "Calculadora de Pegada Ecológica",
+  "short_name": "Pegada Ecológica",
+  "description": "Descubra sua pegada ecológica e receba dicas personalizadas para um estilo de vida mais sustentável",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#2e7d32",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["education", "lifestyle", "utilities"],
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Fazer Teste",
+      "short_name": "Teste",
+      "description": "Iniciar questionário de pegada ecológica",
+      "url": "/questionario",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Ver Resultado",
+      "short_name": "Resultado",
+      "description": "Ver último resultado calculado",
+      "url": "/resultado",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
